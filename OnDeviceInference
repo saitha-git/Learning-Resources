@@ -19,3 +19,6 @@ QUAD's own 4-step flow, each step feeding the next:
 convert_model → profile_workload → orchestrate_workload → generate_code
    (compile)      (measure)          (allocate for          (emit deployable
                                        power/perf tradeoff)    code/config)
+
+Building a distributed training framework from first principles 
+https://www.youtube.com/watch?v=XoGvCBRnwLs -- 
